@@ -1,0 +1,20 @@
+{
+  "sqltools.connections": [
+    
+    
+    {
+      "mysqlOptions": {
+        "authProtocol": "default",
+        "enableSsl": "Disabled"
+      },
+      "previewLimit": 50,
+      "server": "10.25.0.6",
+      "port": 3310,
+      "driver": "MariaDB",
+      "username": "francisco",
+      "name": "QNAP BD (porta 3310)",
+      "database": "ctlisboa_stie",
+      "askForPassword": true
+    }
+  ]
+}

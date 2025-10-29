@@ -1,0 +1,5 @@
+// Funcionamento do MVC (Ex: radios/modificar.php)
+- Busca dados do rádio na base de dados (Modelo)
+- Mostra formulário com os dados preenchidos (View)
+- Atualiza os dados no submit (Controlador + Modelo)
+

@@ -1,0 +1,443 @@
+Entrou no ficheiro modificar.php a 2025-06-18 19:41:50
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:17
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:19
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:19
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:19
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:19
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:19
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:20
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:20
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:20
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:20
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:20
+Entrou no ficheiro modificar.php a 2025-06-18 19:42:20
+Entrou no ficheiro modificar.php a 2025-06-18 19:43:37
+Entrou no ficheiro modificar.php a 2025-06-18 19:44:52
+Entrou no ficheiro modificar.php a 2025-06-18 19:46:41
+Entrou no ficheiro modificar.php a 2025-06-18 19:47:55
+Entrou no ficheiro modificar.php a 2025-06-23 01:53:01
+Entrou no ficheiro modificar.php a 2025-07-07 19:06:02
+Entrou no ficheiro modificar.php a 2025-07-07 20:20:44
+Entrou no ficheiro modificar.php a 2025-07-07 20:25:15
+Entrou no ficheiro modificar.php a 2025-07-07 20:25:19
+Entrou no ficheiro modificar.php a 2025-07-07 20:27:18
+Entrou no ficheiro modificar.php a 2025-07-07 20:30:25
+Entrou no ficheiro modificar.php a 2025-07-07 20:30:50
+Entrou no ficheiro modificar.php a 2025-07-08 16:12:30
+Entrou no ficheiro modificar.php a 2025-07-08 16:12:51
+Recebeu POST com dados: Array
+(
+    [numero_imobilizado] => 1001093591
+    [numero_serie] => R5cW90A03XW
+    [imei] => 352681303139795
+    [marca_id] => 25
+    [modelo_id] => 38
+    [estado_id] => 1
+    [localizacao_id] => 1
+    [funcao_id] => 63
+    [data_entrada] => 2025-03-12
+    [garantia] => 
+    [data_entrega_equip] => 2025-07-08
+    [observacoes] => I264115
+    [id_cartao] => 
+    [acessorios_existentes] => Array
+        (
+            [7] => Array
+                (
+                    [tipo] => Carregador
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [8] => Array
+                (
+                    [tipo] => Capa
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [9] => Array
+                (
+                    [tipo] => Suporte Braço
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+        )
+
+    [acessorios_novos] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+        )
+
+)
+Entrou no ficheiro modificar.php a 2025-07-08 16:12:51
+Entrou no ficheiro modificar.php a 2025-07-08 16:12:57
+Entrou no ficheiro modificar.php a 2025-07-08 17:06:21
+Entrou no ficheiro modificar.php a 2025-07-08 17:06:21
+Entrou no ficheiro modificar.php a 2025-07-08 17:06:21
+Entrou no ficheiro modificar.php a 2025-07-08 17:06:21
+Entrou no ficheiro modificar.php a 2025-07-08 17:06:33
+Recebeu POST com dados: Array
+(
+    [numero_imobilizado] => 1001093591
+    [numero_serie] => R5CW90A03XW
+    [imei] => 352681303139795
+    [marca_id] => 25
+    [modelo_id] => 38
+    [estado_id] => 1
+    [localizacao_id] => 1
+    [funcao_id] => 63
+    [data_entrada] => 2025-03-12
+    [garantia] => 
+    [data_entrega_equip] => 2025-07-08
+    [observacoes] => I264115
+    [id_cartao] => 
+    [acessorios_existentes] => Array
+        (
+            [7] => Array
+                (
+                    [tipo] => Carregador
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [8] => Array
+                (
+                    [tipo] => Capa
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [9] => Array
+                (
+                    [tipo] => Suporte Braço
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+        )
+
+    [acessorios_novos] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+        )
+
+)
+Entrou no ficheiro modificar.php a 2025-07-08 17:06:33
+Entrou no ficheiro modificar.php a 2025-07-09 17:59:35
+Entrou no ficheiro modificar.php a 2025-07-10 18:11:48
+Entrou no ficheiro modificar.php a 2025-07-10 18:13:14
+Recebeu POST com dados: Array
+(
+    [numero_imobilizado] => 1001093654
+    [numero_serie] => R5CW90A0B5F
+    [imei] => 352681303142187
+    [marca_id] => 25
+    [modelo_id] => 38
+    [estado_id] => 1
+    [localizacao_id] => 1
+    [funcao_id] => 20
+    [data_entrada] => 2025-03-12
+    [garantia] => 
+    [data_entrega_equip] => 2025-05-29
+    [observacoes] => 
+    [id_cartao] => 590
+    [acessorios_existentes] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => Carregador
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => Capa
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => Suporte Braço
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+        )
+
+    [acessorios_novos] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+        )
+
+)
+Entrou no ficheiro modificar.php a 2025-07-10 18:13:14
+Entrou no ficheiro modificar.php a 2025-07-10 18:13:27
+Entrou no ficheiro modificar.php a 2025-07-10 18:24:26
+Recebeu POST com dados: Array
+(
+    [numero_imobilizado] => 1001093591
+    [numero_serie] => R5CW90A03XW
+    [imei] => 352681303139795
+    [marca_id] => 25
+    [modelo_id] => 38
+    [estado_id] => 1
+    [localizacao_id] => 1
+    [funcao_id] => 63
+    [data_entrada] => 2025-03-12
+    [garantia] => 
+    [data_entrega_equip] => 2025-07-08
+    [observacoes] => I264115
+    [id_cartao] => 
+    [acessorios_existentes] => Array
+        (
+            [7] => Array
+                (
+                    [tipo] => Carregador
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [8] => Array
+                (
+                    [tipo] => Capa
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [9] => Array
+                (
+                    [tipo] => Suporte Braço
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+        )
+
+    [acessorios_novos] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+        )
+
+)
+Entrou no ficheiro modificar.php a 2025-07-10 18:24:26
+Entrou no ficheiro modificar.php a 2025-07-10 18:24:48
+Entrou no ficheiro modificar.php a 2025-07-10 18:25:23
+Recebeu POST com dados: Array
+(
+    [numero_imobilizado] => 1001093591
+    [numero_serie] => R5CW90A03XW
+    [imei] => 352681303139795
+    [marca_id] => 25
+    [modelo_id] => 38
+    [estado_id] => 1
+    [localizacao_id] => 1
+    [funcao_id] => 63
+    [data_entrada] => 2025-03-12
+    [garantia] => 
+    [data_entrega_equip] => 2025-07-08
+    [observacoes] => I264115
+    [id_cartao] => 639
+    [acessorios_existentes] => Array
+        (
+            [7] => Array
+                (
+                    [tipo] => Carregador
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [8] => Array
+                (
+                    [tipo] => Capa
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [9] => Array
+                (
+                    [tipo] => Suporte Braço
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+        )
+
+    [acessorios_novos] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+        )
+
+)
+Entrou no ficheiro modificar.php a 2025-07-10 18:25:23
+Entrou no ficheiro modificar.php a 2025-07-10 18:25:26
+Recebeu POST com dados: Array
+(
+    [numero_imobilizado] => 1001093591
+    [numero_serie] => R5CW90A03XW
+    [imei] => 352681303139795
+    [marca_id] => 25
+    [modelo_id] => 38
+    [estado_id] => 1
+    [localizacao_id] => 1
+    [funcao_id] => 63
+    [data_entrada] => 2025-03-12
+    [garantia] => 
+    [data_entrega_equip] => 2025-07-08
+    [observacoes] => I264115
+    [id_cartao] => 639
+    [acessorios_existentes] => Array
+        (
+            [7] => Array
+                (
+                    [tipo] => Carregador
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [8] => Array
+                (
+                    [tipo] => Capa
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+            [9] => Array
+                (
+                    [tipo] => Suporte Braço
+                    [estado_id] => 1
+                    [observacoes] => 
+                )
+
+        )
+
+    [acessorios_novos] => Array
+        (
+            [1] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [2] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+            [3] => Array
+                (
+                    [tipo] => 
+                    [estado_id] => 
+                    [observacoes] => 
+                )
+
+        )
+
+)
+Entrou no ficheiro modificar.php a 2025-07-10 18:25:27

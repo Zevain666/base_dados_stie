@@ -1,0 +1,63 @@
+//Ver arvore da aplicação
+//1 - CMD - Aceder à pasta
+X:
+cd \app\gestao_stie
+//2 - Comando para gerar arvore em txt
+tree /f /a > estrutura_app.txt
+
+//Erro comum na obtenção de dados em variáveis
+1️⃣ O erro:
+Parse error: syntax error, unexpected '?' in RadioController.php on line 217
+👉 Este erro:
+$estadoSelecionado = $_GET['estado'] ?? 'Ativo';
+é por usares PHP antigo (provavelmente PHP < 7.0), que não suporta o operador ?? (null coalescing operator).
+
+✅ Solução compatível com todas as versões de PHP:
+$estadoSelecionado = isset($_GET['estado']) ? $_GET['estado'] : 'Ativo';
+👉 Isto faz exatamente o mesmo que a tua versão anterior.
+Portanto, basta substituir essa linha para funcionar em PHP mais antigos.
+
+//Problemas de Versão do PHP
+1️⃣ Uso do isset() em vez de ?? (null coalescing operator)
+Problema:
+Ao usar a sintaxe $_POST['campo'] ?? 'valor', foi detetado o erro:
+Parse error: syntax error, unexpected '?' ...
+Causa:
+O servidor QNAP (onde a aplicação corre) utiliza uma versão antiga de PHP (provavelmente < 7.0), que não suporta o operador ?? introduzido no PHP 7.
+
+Solução:
+Substituir todas as expressões:
+$_POST['campo'] ?? 'valor_default'
+Por esta versão compatível com qualquer PHP:
+isset($_POST['campo']) ? $_POST['campo'] : 'valor_default'
+✅ Esta versão é totalmente segura e compatível com PHP 5.x e superior.
+
+2️⃣ Uso de __DIR__ em require_once e include
+Problema:
+Ao fazer:
+require_once '../config/conexao.php';
+include '../views/computadores/adicionar_computador.php';
+Apareciam erros como:
+failed to open stream: No such file or directory ...
+Causa:
+O PHP interpreta require e include de forma dependente do current working directory (CWD), que muda consoante o ficheiro que iniciou o script:
+
+Exemplo:
+
+Se chamarmos controllers/ComputadorController.php a partir de:
+computadores/adicionar.php
+→ o CWD é computadores/, e então o caminho ../views/... já não é correto.
+
+Solução:
+Para garantir que o caminho é sempre correto (relativo ao controller, não ao CWD), deve-se usar:
+require_once __DIR__ . '/../config/conexao.php';
+include __DIR__ . '/../views/computadores/adicionar_computador.php';
+__DIR__ é uma constante mágica do PHP que contém sempre o caminho absoluto da pasta onde está o ficheiro atual.
+
+✅ Isto torna o código robusto e evita problemas com caminhos relativos.
+
+Resumo de boas práticas:
+Sempre que usares require_once ou include, usa:
+require_once __DIR__ . '/../alguma_coisa.php';
+Sempre que usares valores de $_POST ou $_GET, usa:
+isset($_POST['campo']) ? $_POST['campo'] : 'valor_default';

@@ -1,0 +1,321 @@
+Folder PATH listing for volume Web
+Volume serial number is 115B-13F2
+T:.
+|   estrutura_app.txt
+|   index.php
+|   info.php
+|   logout.php
+|   QNAP BD.session.sql
+|   README
+|   
++---armazem
+|       adicionar.php
+|       exportar_csv.php
+|       index.php
+|       modificar.php
+|       pesquisar.php
+|       
++---ar_condicionado
+|       adicionar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---assets
+|   +---css
+|   |   |   estilo.css
+|   |   |   estilo_header.css
+|   |   |   estilo_lateral.css
+|   |   |   layout.css
+|   |   |   temas.css
+|   |   |   temas_header.css
+|   |   |   temas_lateral.css
+|   |   |   
+|   |   \---assets
+|   |       \---img
+|   |               fundo_login.png
+|   |               
+|   +---img
+|   |       ctl.png
+|   |       fundo_login.png
+|   |       gnr.png
+|   |       intranet.png
+|   |       siiopd.png
+|   |       stie_lx.png
+|   |       
+|   \---js
+|           script.js
+|           tema.js
+|           
++---bastidores
+|       adicionar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---cartoes
+|       adicionar_cartao.php
+|       exportar_cartoes.php
+|       index.php
+|       listar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---computadores
+|   |   index.php
+|   |   
+|   +---acessorios
+|   |       adicionar.php
+|   |       registar.php
+|   |       
+|   +---computadores
+|   |       adicionar.php
+|   |       exportar_computador.php
+|   |       modificar.php
+|   |       pesquisar.php
+|   |       
+|   +---listar
+|   |       index.php
+|   |       index_impressoras.php
+|   |       listar_impressora.php
+|   |       listar_postos.php
+|   |       modificar.php
+|   |       php-error.log
+|   |       
+|   +---perifericos
+|   |       adicionar_impressora.php
+|   |       adicionar_monitor.php
+|   |       adicionar_rato.php
+|   |       adicionar_teclado.php
+|   |       exportar_perifericos.php
+|   |       
+|   \---postos_trabalho
+|           criar_posto.php
+|           pesquisar_postos.php
+|           
++---config
+|       conexao.php
+|       
++---controllers
+|       AcessorioController.php
+|       ArCondicionadoController.php
+|       BastidorController.php
+|       CartaoController.php
+|       ComputadorController.php
+|       DatacenterController.php
+|       debug_modificar_post.log
+|       DiscoController.php
+|       EquipamentoRedeController.php
+|       log_teste.log
+|       MaterialArmazemController.php
+|       PerfilController.php
+|       PerifericoController.php
+|       PostoController.php
+|       PostosVigiaController.php
+|       RadioController.php
+|       RamModulosController.php
+|       TelefoneController.php
+|       TelemovelController.php
+|       UpsController.php
+|       UtilizadorController.php
+|       
++---datacenters
+|       adicionar.php
+|       exportar_csv.php
+|       index.php
+|       listar.php
+|       pesquisar.php
+|       
++---discos
+|       adicionar.php
+|       
++---documentação
+|       Dicas_Uteis.txt
+|       notas_adaptacao_mvc.txt
+|       
++---documentos
+|       CARI.pdf
+|       lista_telefonica_comando_geral.pdf
+|       lista_telefonica_lisboa.pdf
+|       teste.txt
+|       
++---equipamentos_rede
+|       adicionar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---includes
+|       auth.php
+|       footer.php
+|       head.php
+|       header.php
+|       menu_lateral.php
+|       
++---postos_vigia
+|       adicionar_posto.php
+|       historico_instalacoes.php
+|       index.php
+|       listar_postos.php
+|       materiais_por_posto.php
+|       registar_instalacao.php
+|       
++---radios
+|       adicionar.php
+|       exportar_csv.php
+|       index.php
+|       listar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---ram
+|       adicionar.php
+|       
++---reparacoes
+|       debug.php
+|       debug_log.txt
+|       debug_post.log
+|       escolher_tipo_manutencao.php
+|       index.php
+|       listar_reparacoes.php
+|       modificar_reparacao.php
+|       pesquisar_computador.php
+|       pesquisar_periferico.php
+|       pesquisar_radio.php
+|       pesquisar_reparacao.php
+|       pesquisar_telefone.php
+|       pesquisar_telemovel.php
+|       registar_reparacao.php
+|       registar_reparacao_computador.php
+|       teste.php
+|       
++---sql
+|       ComandoUteis.sql
+|       estatisticas.sql
+|       inserir_cartoes_ 1.sql
+|       inserir_funcoes.sql
+|       inserts_perifericos_impressoras.sql
+|       insert_telefones.sql
+|       inventario_radios.sql
+|       relatorios_gerais.sql
+|       teste_conexao.sql
+|       utilizadores.sql
+|       utilizadores_ativos.sql
+|       
++---telefones
+|       adicionar.php
+|       exportar_csv.php
+|       index.php
+|       listar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---telemoveis
+|       adicionar.php
+|       debug_post.log
+|       exportar_csv.php
+|       index.php
+|       listar.php
+|       modificar.php
+|       pesquisar.php
+|       
++---ups
+|       adicionar.php
+|       modificar.php
+|       pesquisar.php
+|       
+\---views
+    |   dashboard.php
+    |   logout.php
+    |   
+    +---acessorios
+    |       adicionar_acessorio.php
+    |       
+    +---ar_condicionados
+    |       adicionar.php
+    |       modificar.php
+    |       pesquisar.php
+    |       
+    +---bastidores
+    |       adicionar.php
+    |       modificar.php
+    |       pesquisar.php
+    |       
+    +---cartoes
+    |       adicionar_cartao.php
+    |       listar_cartao.php
+    |       modificar_cartao.php
+    |       pesquisar_cartao.php
+    |       
+    +---computadores
+    |       adicionar_computador.php
+    |       listar_equipamentos.php
+    |       modificar_computador.php
+    |       pesquisar_computador.php
+    |       
+    +---datacenters
+    |       adicionar_datacenter.php
+    |       listar_datacenters.php
+    |       pesquisar.php
+    |       
+    +---discos
+    |       adicionar.php
+    |       
+    +---equipamentos_rede
+    |       adicionar.php
+    |       modificar.php
+    |       pesquisar.php
+    |       
+    +---materiais
+    |       adicionar.php
+    |       modificar.php
+    |       pesquisar.php
+    |       
+    +---perifericos
+    |       adicionar_periferico.php
+    |       listar_impressoras.php
+    |       listar_todas_impressoras.php
+    |       modificar_impressora.php
+    |       
+    +---postos_trabalho
+    |       criar_posto.php
+    |       pesquisar_postos.php
+    |       
+    +---postos_vigia
+    |       adicionar.php
+    |       historico_instalacoes.php
+    |       listar.php
+    |       materiais_por_posto.php
+    |       
+    +---radios
+    |       adicionar_radio.php
+    |       listar_radio.php
+    |       modificar_radio.php
+    |       pesquisar_radio.php
+    |       
+    +---ram
+    |       adicionar.php
+    |       
+    +---telefones
+    |       adicionar_telefone.php
+    |       listar_telefones.php
+    |       modificar_telefones.php
+    |       pesquisar_telefone.php
+    |       
+    +---telemoveis
+    |       adicionar_telemoveis.php
+    |       listar_telemoveis.php
+    |       modificar_telemoveis.php
+    |       pesquisar_telemoveis.php
+    |       
+    +---ups
+    |       adicionar.php
+    |       modificar.php
+    |       pesquisar.php
+    |       
+    \---utilizadores
+            editar_perfil.php
+            editar_utilizador.php
+            eliminar_utilizador.php
+            gestao_utilizadores.php
+            listar_utilizador.php
+            novo_utilizador.php
+            utilizadores.php
+            

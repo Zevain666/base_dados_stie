@@ -1,0 +1,31 @@
+1. Parar o serviço MySQL/MariaDB
+/etc/init.d/mysqld.sh stop
+2. Editar o script de arranque para incluir --skip-grant-tables
+vi /etc/init.d/mysqld.sh
+🔎 Localiza a linha semelhante a:
+$bindir/mysqld_safe --defaults-file=$MY_CNF --datadir=$datadir --tmpdir=$tmpdir --pid-file=$pid_file --user=$user &
+✏️ Edita adicionando --skip-grant-tables:
+$bindir/mysqld_safe --defaults-file=$MY_CNF --datadir=$datadir --tmpdir=$tmpdir --pid-file=$pid_file --user=$user --skip-grant-tables &
+💾 Guarda e sai com:
+ESC
+:wq
+3. Iniciar o MySQL em modo inseguro (sem autenticação)
+/etc/init.d/mysqld.sh start
+4. Aceder ao MySQL sem password
+/usr/local/mysql/bin/mysql -u root
+5. Atualizar a password do utilizador root
+UPDATE user SET password = PASSWORD('admin') WHERE user = 'root';
+FLUSH PRIVILEGES;
+EXIT;
+6. Remover o parâmetro --skip-grant-tables do script
+vi /etc/init.d/mysqld.sh
+🔙 Restaura a linha para o original:
+$bindir/mysqld_safe --defaults-file=$MY_CNF --datadir=$datadir --tmpdir=$tmpdir --pid-file=$pid_file --user=$user &
+💾 Guarda e sai com :wq
+
+7. Reiniciar o serviço de forma segura
+/etc/init.d/mysqld.sh stop
+/etc/init.d/mysqld.sh start
+8. Testar o acesso com a nova password
+/usr/local/mysql/bin/mysql -u root -p
+# (inserir a password: admin)

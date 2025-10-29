@@ -1,0 +1,131 @@
+
+📂 Notas de Adaptação do adicionar_radio.php para arquitetura MVC + Includes + CSS/JS
+
+─────────────────────────────────────────────────────────────
+1. Conversão para estrutura MVC
+─────────────────────────────────────────────────────────────
+
+Objetivo: Separar lógica (Controller), dados (Model) e visualização (View)
+
+• Criado controlador `radios/adicionar.php`:
+  - Verifica sessão (`session_start`, `$_SESSION['utilizador']`)
+  - Faz `require_once` do ficheiro de funções ou Model (`radioModel.php`)
+  - Recolhe dados das tabelas auxiliares:
+      - `getLocalizacoes()`
+      - `getSeccoes()`
+      - `getEstados()`
+  - Obtém próximo ID disponível via `getNextRadioId()`
+  - Se formulário submetido, executa `inserirRadio()` com dados `$_POST`
+  - Redireciona após guardar com `header()`
+
+• Criada View: `views/radios/adicionar_radio.php`
+  - Contém apenas HTML/PHP de interface
+  - Recebe variáveis via `include`
+
+
+─────────────────────────────────────────────────────────────
+2. Includes corrigidos para funcionar em subpastas
+─────────────────────────────────────────────────────────────
+
+Problema: Includes como `include '../../includes/header.php'` falhavam dependendo da localização do ficheiro.
+
+Solução:
+    <?php include __DIR__ . '/../../includes/header.php'; ?>
+    <?php include __DIR__ . '/../../includes/menu_lateral.php'; ?>
+    <?php include __DIR__ . '/../../includes/footer.php'; ?>
+
+✔️ `__DIR__` garante o caminho absoluto correto, mesmo em views dentro de subdiretórios.
+
+
+─────────────────────────────────────────────────────────────
+3. Caminhos de CSS e JS corrigidos
+─────────────────────────────────────────────────────────────
+
+Problema: Caminhos relativos como `../../assets/css/estilo.css` funcionavam apenas em certas pastas.
+
+Solução:
+• Definido `BASE_URL` no `config.php`:
+    define('BASE_URL', '/app/gestao_stie');
+
+• Nos ficheiros HTML:
+    <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/estilo.css">
+    <script src="<?= BASE_URL ?>/assets/js/tema.js"></script>
+
+✔️ Isso assegura que os assets funcionam corretamente a partir de qualquer subpasta.
+
+
+─────────────────────────────────────────────────────────────
+4. Correções visuais no formulário
+─────────────────────────────────────────────────────────────
+
+• Estilo `.form-box` e seus inputs adicionados ao CSS principal:
+
+    .form-box {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+        background: var(--fundo-form);
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .form-box form {
+        text-align: left;
+    }
+
+    form input[type="text"],
+    form input[type="date"],
+    form select,
+    form textarea {
+        width: 100%;
+        padding: 8px 10px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        border: 1px solid var(--borda);
+        background: white;
+    }
+
+
+─────────────────────────────────────────────────────────────
+5. Footer passou a estar fora da .container
+─────────────────────────────────────────────────────────────
+
+Antes:
+    <div class="container">
+        ...
+        <?php include 'footer.php'; ?>
+    </div>
+
+Depois:
+    <div class="container">
+        ...
+    </div>
+    <?php include 'footer.php'; ?>
+
+✔️ Garante que o `footer` se estende por baixo do menu lateral.
+
+
+─────────────────────────────────────────────────────────────
+6. Estrutura de pastas da aplicação
+─────────────────────────────────────────────────────────────
+
+/app
+  /gestao_stie
+    /assets
+      /css
+      /js
+    /includes
+      header.php
+      menu_lateral.php
+      footer.php
+    /models
+      radioModel.php
+    /radios
+      adicionar.php      ← Controller
+    /views
+      /radios
+        adicionar_radio.php ← View
+    /_documentacao
+      _notas_adaptacao_mvc.txt ← ESTE FICHEIRO

@@ -1,0 +1,27 @@
+
+Logotipo do PHP
+PHP Versão 5.6.40
+Sistema	Linux LSB00000004CS 3.2.26 #2 SMP Qua Jun 19 12:31:45 CST 2024 armv7l
+Data de construção	19 de junho de 2024 12:13:39
+Comando Configurar	'./configure' '--disable-debug' '--prefix=/root/daily_build/armms01/4.3.5/Model/TS-X31/../../NasMgmt/HTTP/php5' '--with-config-file-path=/etc/config/php.ini' '--with-config-file-scan-dir=/etc/config/php.d' '--enable-ftp=shared' '--enable-sockets=shared' '--with-gettext=shared' '--with-zlib=shared' '--with-jpeg-dir=/root/daily_build/armms01/4.3.5/Model/TS-X31/../../Build/armv7-linux' '--with-png-dir=/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--with-gd=shared' '--with-freetype-dir=/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--enable-gd-native-ttf=shared' '--enable-mbstring=shared' '--with-openssl=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--with-libxml-dir=/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--enable-libxml=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--enable-sqlite-utf8=shared' '--with-mysql=shared,mysqlnd' '--with-mcrypt=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--enable-zend-multibyte=shared' '--with-iconv=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--enable-exif=shared' '--with-pdo-mysql=shared,mysqlnd' '--enable-pdo=shared' '--with-pdo-sqlite=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--with-sqlite=shared' '--with-curl=shared,/root/daily_build/armms01/4.3.5/Model/TS-X31/../../SysUtil/curl-7.43.0' '--with-curlwrappers=shared,/root/daily_build/armms01/4.3.5/Model/TS-X31/../../SysUtil/curl-7.43.0' '--with-xsl=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--with-mysqli=shared,mysqlnd' '--enable-calendar=shared' '--enable-bcmath=shared' '--with-ldap=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--with-imap=shared,/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--with-imap-ssl=/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr' '--enable-dba=shared' '--enable-dbase=shared' '--enable-shmop=shared' '--enable-wddx=shared' '--enable-zip=shared' '--with-xmlrpc=shared' '--enable-soap=shared' '--with-mssql=shared,/root/daily_build/armms01/4.3.5/Model/TS-X31/../../NasMgmt/HTTP/php_modules/php_mod_install/arm' '--enable-pcntl=shared' '--host=arm-openwrt-linux' '--build=arm' '--enable-mysqlnd=shared' '--enable-session=shared' '--with-sqlite3=shared' '--enable-fpm' '--with-fpm-user=httpdusr' '--with-fpm-group=administrators' 'build_alias=arm' 'host_alias=arm-openwrt-linux' 'CC=arm-openwrt-linux-gcc' 'CFLAGS=-DHAVE_SIG_T '-D_FILE_OFFSET_BITS=64' '-O2'' 'LDFLAGS=-Wl,-rpath=/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr/lib '-L/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/lib' '-L/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr/lib'' 'CPPFLAGS=-I/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/include '-I/opt/cross-project/arm/mindspeed/target-arm_v7-a_glibc-2.14.1_eabi/usr/include' '-I/root/daily_build/armms01/4.3.5/Model/TS-X31/../../Kernel/linux-3.2.26/include''
+API do servidor	FPM/FastCGI
+Suporte de diretório virtual	desabilitado
+Caminho do arquivo de configuração (php.ini)	/etc/config/php.ini
+Arquivo de configuração carregado	/mnt/HDA_ROOT/.config/php.ini
+Verifique este diretório em busca de arquivos .ini adicionais	/etc/config/php.d
+Arquivos .ini adicionais analisados	/etc/config/php.d/ext.ini
+API PHP	20131106
+Extensão PHP	20131226
+Extensão Zend	220131226
+Construção de extensão Zend	API220131226,NTS
+Construção de extensão PHP	API20131226,NTS
+Construção de depuração	não
+Segurança de rosca	desabilitado
+Manipulação de Sinal Zend	desabilitado
+Gerenciador de memória Zend	habilitado
+Suporte Zend Multibyte	fornecido por mbstring
+Suporte IPv6	habilitado
+Suporte DTrace	desabilitado
+Fluxos PHP registrados	https, ftps, compress.zlib, php, arquivo, glob, dados, http, ftp, phar, zip
+Transportes de soquete de fluxo registrados	tcp, udp, unix, udg, ssl, sslv3, sslv2, tls, tlsv1.0, tlsv1.1, tlsv1.2
+Filtros de fluxo registrados	zlib.*, convert.iconv.*, string.rot13, string.toupper, string.tolower, string.strip_tags, convert.*, consumido, dechunk, mcrypt.*, mdecrypt.*
